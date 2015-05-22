@@ -4,7 +4,7 @@ _**Diagrama de Actividad - Generar orden de entrega:**_
 
 _**Diagrama de Estado - Orden de entrega:**_
 
-![Estados orden de entrega](https://github.com/oarom/umlPrototype/blob/master/diagramas/OrdenEntrega/ OrdenEntregaEst.jpg)
+![Estados orden de entrega](https://github.com/oarom/umlPrototype/blob/master/diagramas/OrdenEntrega/OrdenEntregaEst.jpg)
 
 _**Diagrama de secuencia - Cerrar orden de entrega:**_
 
