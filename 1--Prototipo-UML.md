@@ -27,6 +27,7 @@ _**Diagrama de despliegue:**_
 ![Diagrama de clases](https://github.com/oarom/umlPrototype/blob/master/diagramas/Deployment.jpg)
 
 
-_**Diagramas de secuencia:**_
+_**Diagramas de secuencia, estado y actividad:**_
 
-
+* [Ordenes de compra](https://github.com/oarom/umlPrototype/wiki/2--Ordenes-de-compra)
+* [Ordenes de entrega](https://github.com/oarom/umlPrototype/wiki/2--Ordenes-de-entrega)
