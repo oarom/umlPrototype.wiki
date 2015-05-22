@@ -4,7 +4,7 @@ _**Diagrama de Actividad - Generar orden de compra:**_
 
 _**Diagrama de Estado - Orden de compra:**_
 
-![Controlar existencias agotadas](https://github.com/oarom/umlPrototype/blob/master/diagramas/OrdenCompra/ControlarExtAgotadas.jpg)
+![Controlar existencias agotadas](https://github.com/oarom/umlPrototype/blob/master/diagramas/OrdenCompra/OrdenCompraEst.jpg)
 
 _**Diagrama de secuencia - Generar orden de compra:**_
 
