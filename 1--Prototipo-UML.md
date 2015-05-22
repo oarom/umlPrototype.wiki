@@ -1,4 +1,4 @@
-**Bienvenido a la wiki de umlPrototype!**
+**Bienvenido a la wiki del prototipo UML - Grupo 14!**
 ***
 
 
