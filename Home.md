@@ -1,4 +1,4 @@
-** Bienvenido a la wiki de umlPrototype!**
+**Bienvenido a la wiki de umlPrototype!**
 ***
 
 
@@ -28,4 +28,5 @@ _**Diagrama de despliegue:**_
 
 
 _**Diagramas de secuencia:**_
+
 
