@@ -1,4 +1,4 @@
-**# Bienvenido a la wiki de umlPrototype!**
+** Bienvenido a la wiki de umlPrototype!**
 ***
 
 
@@ -25,4 +25,7 @@ _**Diagrama de clases:**_
 _**Diagrama de despliegue:**_
 
 ![Diagrama de clases](https://github.com/oarom/umlPrototype/blob/master/diagramas/Deployment.jpg)
+
+
+_**Diagramas de secuencia:**_
 
