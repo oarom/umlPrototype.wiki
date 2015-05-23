@@ -15,3 +15,6 @@ _**3. Proveedor:**_ Mantiene la información de los proveedores, compras u órde
 Este tiene como objetivo controlar y gestionar los proveedores.
 Tiene asociados los productos, los proveedores y los pedidos.
 Elementos: Nombre, NIT, teléfono, dirección, ciudad, producto, pedido, precio y cantidad.
+
+
+_**Para ver el prototipo funcionando por favor siga el siguiente link: [Prototipo UML](http://env-0826801.jl.serv.net.mx/prototipoUML/)**_
